@@ -1,0 +1,14 @@
+# 所有语言模型训练使用 AdamW。小模型的 --steps、--seeds 等命令行参数优先。
+train_fraction: 0.90
+validation_end: 0.95
+seeds: [0, 1, 2]
+models: [transformer, mamba, delta, pair, product, mamba_delta, mamba_pair]
+lr: 0.003
+weight_decay: 0.01
+clip_norm: 1.0
+seed_offset: 431
+cosine_floor: 0.1
+small: {steps: 1000, batch_size: 16, warmup: 50, score_batch: 32}
+long: {steps: 750, batch_size: 2, warmup: 38, context: 512}
+large: {steps: 1000, batch_size: 2, warmup: 50, log_interval: 250}
+feedback: {steps: 200, batch_size: 2, lr: 0.001, seed_offset: 41900}

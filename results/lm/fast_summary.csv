@@ -1,0 +1,13 @@
+model,mode,source,old_bpc,fast_bpc,route_accuracy,first,stable
+pair,dual,shakespeare,2.866935,2.882373,0.958656,,
+pair,dual,new,2.809887,2.814152,0.983382,,
+pair,dual,switch,2.824439,2.835774,0.921875,0.53012,0.97619
+pair,mixture,shakespeare,2.873281,2.88067,0.972438,,
+pair,mixture,new,2.900001,2.915873,0.933529,,
+pair,mixture,switch,2.908416,2.9277,0.799851,0.036145,0.94246
+mamba,dual,shakespeare,2.74793,2.765365,0.958656,,
+mamba,dual,new,2.674567,2.679319,0.983382,,
+mamba,dual,switch,2.685274,2.696919,0.921875,0.53012,0.97619
+mamba,mixture,shakespeare,2.754367,2.763518,0.972438,,
+mamba,mixture,new,2.796776,2.812008,0.933529,,
+mamba,mixture,switch,2.791175,2.811824,0.799851,0.036145,0.94246

@@ -1,0 +1,22 @@
+# 从项目根目录运行
+# uv run --locked tools/run.py --config src/config/example.yaml lm train /tmp/taiji_shakespeare.txt
+# 仅覆盖下列字段，训练产物写入被 Git 忽略的 results/lm/local/quick。
+model:
+  small:
+    width: 32
+    heads: 2
+    context: 32
+training:
+  models: [transformer]
+  seeds: [7]
+  lr: 0.001
+  small:
+    steps: 2
+    batch_size: 4
+    warmup: 1
+experiment:
+  folders:
+    training: local/quick
+  models: [wide]
+  seeds: [0]
+  workers: 1

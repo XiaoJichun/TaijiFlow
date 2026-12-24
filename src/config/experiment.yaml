@@ -1,0 +1,29 @@
+# 对照实验与生成演示。测试夹具独立于这些实验默认值。
+models: [wide, transformer]
+seeds: [0, 1, 2]
+threads: 1
+workers: 6
+eval_batch: 2
+error_tables: [fixed29, tier29, error29, bounded28]
+cache_lengths: [2, 4, 8]
+cache_weights: [0.0, 0.1, 0.25, 0.5]
+demo:
+  model: pair
+  prompt: "KING:\n"
+  count: 180
+  seed: 42
+  half_life: 32
+  cache_weight: 0.5
+single_workers: 1
+check_workers: 2
+credit_mode: credit
+folders: {training: runs, continual: continual_runs, pairs: pair_runs}
+adapter_demo:
+  kind: pair
+  mode: mixture
+  text: Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do.
+replay_grid: [1, 2, 4, 8, 16, 32, 64, 128]
+switch_periods: [4, 8, 16, 32]
+evidence_caps: [1, 2, 3, 4, 5, 6, 8, 10, 14, 20]
+stream_lengths: [256, 1024, 4096]
+stream_chunk: 128

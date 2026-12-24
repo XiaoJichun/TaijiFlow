@@ -1,0 +1,15 @@
+# 层级和组合参考实验的采样与收敛参数
+composition:
+  sizes: [8, 12, 16]
+  iterations: 200
+  tolerance: 1.0e-10
+  noise: 0.05
+  shuffle_seed_offset: 10000
+continual_seeds: 20
+lazy_seed: 42
+lazy_steps: 128
+composition_seeds: 50
+constraint_seeds: 100
+constraint_tolerance: 0.05
+constraint_budget: 4
+anchor_budget: 1.0e-8

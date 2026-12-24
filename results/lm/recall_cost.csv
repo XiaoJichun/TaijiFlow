@@ -1,0 +1,6 @@
+mode,us_per_char,history_bytes,index_bytes
+base,10.7327,0,0
+original,41.0411,2054,0
+learned_short,30.9074,2072,0
+learned_long,60.2894,16408,0
+indexed,52.2022,16408,49152

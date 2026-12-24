@@ -1,0 +1,32 @@
+# 结构化检索和噪声反馈
+steps: 1500
+batch_size: 128
+eval_examples: 4096
+seed_count: 3
+seed: 0
+train_seed_offset: 100
+lr: 0.003
+pair_lr: 0.01
+clip_norm: 1.0
+answer_length: 38
+error_rate: 0.1
+confidence: 0.95
+prior_mix: 0.001
+train_records: 8
+pair_seed_offset: 900
+gate_width: 128
+write_bias: -2.0
+edit: {steps: 450, lr: 0.08, seed_offset: 43000}
+fact: {steps: 800, lr: 0.06, seed_offset: 7200}
+answer_batch: 16
+answer_steps: 500
+answer_seed_offset: 8800
+answer_missing_rate: 0.25
+edits: original
+results_file: results.csv
+recall_models: [transformer, gate, taiji, slot_gate, slot_taiji]
+routing_models: [transformer, compact, memory, memory_random]
+routing_width: 8
+routing_scale: 12.0
+pair_width: 32
+retention: 1.0

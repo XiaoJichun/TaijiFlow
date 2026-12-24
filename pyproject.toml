@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taijiflow"
+version = "2.1.0"
+description = "Sequence memory, language modeling and continual learning experiments"
+requires-python = ">=3.10"
+
+dependencies = [
+    "torch==2.6.0",
+    "numpy>=1.26,<3",
+    "pyyaml>=6.0.2,<7",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform != 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"taijiflow.assets" = ["lm/*.pt", "lm/*.json", "lm/adapters/*.pt", "retrieval/*.pt", "retrieval/*.json", "retrieval/*.bin"]
+
+[tool.setuptools.data-files]
+"share/taijiflow/config" = [
+    "src/config/core.yaml", "src/config/model.yaml", "src/config/training.yaml",
+    "src/config/memory.yaml", "src/config/continual.yaml", "src/config/retrieval.yaml",
+    "src/config/experiment.yaml", "src/config/recall.yaml",
+]

@@ -1,0 +1,23 @@
+# 低秩适配、回放和连续更新
+adapter_rank: 4
+steps: 200
+batch_size: 16
+replay_windows: 4
+past_seed_offset: 500
+full_lr: 0.002
+adapter_lr: 0.01
+replay_updates: 200
+replay_lr: 0.0003
+replay_seed_offset: 10031
+head_lr: 0.003
+sequential_steps: 60
+chunk: 512
+capacity: 16
+reservoir_seed_offset: 1001
+stage_seed_offset: 20000
+router: {buckets: 8192, steps: 400, seed: 123, lr: 0.015, weight_decay: 0.1, period: 16}
+models: [pair, mamba]
+route_horizon: 4
+router_weight_decay: 0.1
+evidence_cap: {dual: 6, mixture: 8}
+merge: {center: 0.75, radius: 0.25, seed_offset: 735}

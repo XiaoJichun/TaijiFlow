@@ -1,0 +1,22 @@
+# 记忆检索压力测试。定位由 prefill 和 spacing 推导，不需要手工修改下标。
+samples: 512
+prefill: 16384
+spacing: 128
+generator_batch: 64
+lookup_batch: 32
+busy_repeats: 8
+marker_seed: 823
+prefill_seed: 950
+gaps: [128, 1024, 4096, 16384]
+medium_gaps: [128, 1024, 4096, 16384, 32768]
+long_gaps: [128, 1024, 4096, 16384, 32768, 65536, 98304]
+revision_gaps: [4096, 32768, 65536]
+workers: {hybrid: 8, medium: 6, long: 4}
+seeds:
+  dense: [101, 202, 303, 404]
+  hybrid: [505, 606, 707, 808]
+  lanes: [909, 1010, 1111, 1212]
+  local26: [1313, 1414, 1515, 1616]
+  bounded28: [1717, 1818, 1919, 2020]
+  tier29: [2121, 2222, 2323, 2424]
+  revision: [2525, 2626, 2727, 2828]

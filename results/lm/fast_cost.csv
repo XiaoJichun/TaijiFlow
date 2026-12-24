@@ -1,0 +1,5 @@
+model,mode,ms_before,ms_after,speedup
+pair,dual,2.23631,1.20311,1.859
+pair,mixture,4.50855,1.26526,3.563
+mamba,dual,2.81785,1.52793,1.844
+mamba,mixture,5.86979,1.60623,3.654

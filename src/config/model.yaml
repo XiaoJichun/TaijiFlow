@@ -1,0 +1,34 @@
+# 修改网络形状后需重新训练匹配的权重。每头维度必须为偶数。
+small:
+  width: 48
+  heads: 2
+  context: 48
+  block_budget: 22000
+  parallel_ssm_width: 36
+  parallel_heads: 1
+  mix: 0.5
+large:
+  width: 96
+  heads: 4
+  context: 1024
+  block_budget: 88000
+million:
+  width: 192
+  block_budget: 352000
+  dilation: [2, 4]
+rotary_base: 10000
+ssm:
+  width: 72
+  state_size: 4
+  rank: 3
+  dt_min: 0.001
+  dt_max: 0.1
+local:
+  kernel: 4
+  wide_kernel: 8
+  decay_kernel: 8
+  short_horizon: 16
+  log_rate_min: -4.0
+  log_rate_max: 0.0
+  address_width: 16
+  product_width: 8

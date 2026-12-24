@@ -1,0 +1,5 @@
+model,mode,window_ms,bounded_ms
+pair,dual,1.21938,1.221
+mamba,dual,1.52777,1.52917
+pair,mixture,1.27242,1.26626
+mamba,mixture,1.58344,1.58977
